@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8" />
+  <title>नेपाली सामान्य ज्ञान क्विज</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0dbbac, #FFFFFF);
+      color: #333;
+      padding: 30px;
+      max-width: 800px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 1px #ccc;
+    }
+    .question {
+      font-weight: bold;
+      background: #ffffffcc;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-top: 20px;
+      transition: background-color 0.3s;
+    }
+    .options label {
+      display: block;
+      padding: 10px 15px;
+      margin: 5px 0;
+      background: #f0f0f0;
+      border-left: 5px solid #ccc;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s, border-left-color 0.3s;
+    }
+    .options input[type="radio"] {
+      margin-right: 10px;
+      cursor: pointer;
+    }
+    .options label:hover {
+      background-color: #d0f0fd;
+      border-left-color: #3498db;
+    }
+    .scoreboard {
+      margin-top: 30px;
+      font-size: 20px;
+      background: #ecf0f1;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      font-weight: bold;
+      color: #2c3e50;
+    }
+  </style>
+</head>
+<body>
+  <h1>............नेपाली सामान्य ज्ञान..............<h1>
+    
+  <form id="quizForm">
+
+    <div class="question">1. नेपालको राजधानी कुन हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q1" value="0" onclick="updateScore()"> पोखरा</label>
+      <label><input type="radio" name="q1" value="1" onclick="updateScore()"> काठमाडौं</label>
+      <label><input type="radio" name="q1" value="0" onclick="updateScore()"> जनकपुर</label>
+      <label><input type="radio" name="q1" value="0" onclick="updateScore()"> धरान</label>
+    </div>
+
+    <div class="question">2. नेपालको राष्ट्रिय फूल कुन हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q2" value="0" onclick="updateScore()"> गुलाफ</label>
+      <label><input type="radio" name="q2" value="0" onclick="updateScore()"> सुनाखरी</label>
+      <label><input type="radio" name="q2" value="1" onclick="updateScore()"> लालिगुराँस</label>
+      <label><input type="radio" name="q2" value="0" onclick="updateScore()"> धतुरो</label>
+    </div>
+
+    <div class="question">3. सगरमाथाको उचाइ कति हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q3" value="1" onclick="updateScore()"> ८८४८.८६ मिटर</label>
+      <label><input type="radio" name="q3" value="0" onclick="updateScore()"> ८८५० मिटर</label>
+      <label><input type="radio" name="q3" value="0" onclick="updateScore()"> ८८४५ मिटर</label>
+      <label><input type="radio" name="q3" value="0" onclick="updateScore()"> ८८५५ मिटर</label>
+    </div>
+
+    <div class="question">4. नेपालको राष्ट्रिय जनावर कुन हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q4" value="1" onclick="updateScore()"> गैंडा</label>
+      <label><input type="radio" name="q4" value="0" onclick="updateScore()"> बाघ</label>
+      <label><input type="radio" name="q4" value="0" onclick="updateScore()"> गोरु</label>
+      <label><input type="radio" name="q4" value="0" onclick="updateScore()"> हात्ती</label>
+    </div>
+
+    <div class="question">5. नेपालको राष्ट्रगानको नाम के हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q5" value="1" onclick="updateScore()"> सयौं थुँगा फूलका</label>
+      <label><input type="radio" name="q5" value="0" onclick="updateScore()"> नेपाल हाम्रो</label>
+      <label><input type="radio" name="q5" value="0" onclick="updateScore()"> जय नेपाल</label>
+      <label><input type="radio" name="q5" value="0" onclick="updateScore()"> हाम्रो देश</label>
+    </div>
+
+    <div class="question">6. नेपाल कहिले गणतन्त्र घोषणा भयो?</div>
+    <div class="options">
+      <label><input type="radio" name="q6" value="0" onclick="updateScore()"> २०६१</label>
+      <label><input type="radio" name="q6" value="1" onclick="updateScore()"> २०६५</label>
+      <label><input type="radio" name="q6" value="0" onclick="updateScore()"> २०६३</label>
+      <label><input type="radio" name="q6" value="0" onclick="updateScore()"> २०६४</label>
+    </div>
+
+    <div class="question">7. नेपालको पहिलो राष्ट्रपति को हुन्?</div>
+    <div class="options">
+      <label><input type="radio" name="q7" value="1" onclick="updateScore()"> रामवरण यादव</label>
+      <label><input type="radio" name="q7" value="0" onclick="updateScore()"> विद्या भण्डारी</label>
+      <label><input type="radio" name="q7" value="0" onclick="updateScore()"> शेरबहादुर देउवा</label>
+      <label><input type="radio" name="q7" value="0" onclick="updateScore()"> गगन थापा</label>
+    </div>
+
+    <div class="question">8. नेपालमा जम्मा प्रदेश कति छन्?</div>
+    <div class="options">
+      <label><input type="radio" name="q8" value="0" onclick="updateScore()"> ५</label>
+      <label><input type="radio" name="q8" value="0" onclick="updateScore()"> ६</label>
+      <label><input type="radio" name="q8" value="1" onclick="updateScore()"> ७</label>
+      <label><input type="radio" name="q8" value="0" onclick="updateScore()"> ८</label>
+    </div>
+
+    <div class="question">9. नेपालको सबैभन्दा लामो नदी कुन हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q9" value="0" onclick="updateScore()"> कोशी</label>
+      <label><input type="radio" name="q9" value="1" onclick="updateScore()"> कर्णाली</label>
+      <label><input type="radio" name="q9" value="0" onclick="updateScore()"> गण्डकी</label>
+      <label><input type="radio" name="q9" value="0" onclick="updateScore()"> बागमती</label>
+    </div>
+
+    <div class="question">10. पोखरा कुन प्रदेशमा पर्छ?</div>
+    <div class="options">
+      <label><input type="radio" name="q10" value="0" onclick="updateScore()"> १</label>
+      <label><input type="radio" name="q10" value="0" onclick="updateScore()"> २</label>
+      <label><input type="radio" name="q10" value="0" onclick="updateScore()"> ३</label>
+      <label><input type="radio" name="q10" value="1" onclick="updateScore()"> ४</label>
+    </div>
+
+    <div class="question">11. जनकपुर कुन प्रदेशमा पर्छ?</div>
+    <div class="options">
+      <label><input type="radio" name="q11" value="0" onclick="updateScore()"> १</label>
+      <label><input type="radio" name="q11" value="1" onclick="updateScore()"> २</label>
+      <label><input type="radio" name="q11" value="0" onclick="updateScore()"> ३</label>
+      <label><input type="radio" name="q11" value="0" onclick="updateScore()"> ४</label>
+    </div>
+
+    <div class="question">12. नेपालको राष्ट्रिय खेल कुन हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q12" value="0" onclick="updateScore()"> फुटबल</label>
+      <label><input type="radio" name="q12" value="1" onclick="updateScore()"> डण्डीबियो</label>
+      <label><input type="radio" name="q12" value="0" onclick="updateScore()"> भलिबल</label>
+      <label><input type="radio" name="q12" value="0" onclick="updateScore()"> कबड्डी</label>
+    </div>
+
+    <div class="question">13. त्रिभुवन विमानस्थल कहाँ पर्छ?</div>
+    <div class="options">
+      <label><input type="radio" name="q13" value="0" onclick="updateScore()"> पोखरा</label>
+      <label><input type="radio" name="q13" value="1" onclick="updateScore()"> काठमाडौं</label>
+      <label><input type="radio" name="q13" value="0" onclick="updateScore()"> बिराटनगर</label>
+      <label><input type="radio" name="q13" value="0" onclick="updateScore()"> नेपालगञ्ज</label>
+    </div>
+
+    <div class="question">14. नेपालमा संविधान दिवस कहिले मनाइन्छ?</div>
+    <div class="options">
+      <label><input type="radio" name="q14" value="1" onclick="updateScore()"> असोज ३</label>
+      <label><input type="radio" name="q14" value="0" onclick="updateScore()"> भदौ १</label>
+      <label><input type="radio" name="q14" value="0" onclick="updateScore()"> श्रावण १५</label>
+      <label><input type="radio" name="q14" value="0" onclick="updateScore()"> कार्तिक १०</label>
+    </div>
+
+    <div class="question">15. गौतम बुद्धको जन्मस्थान कहाँ हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q15" value="0" onclick="updateScore()"> काठमाडौं</label>
+      <label><input type="radio" name="q15" value="1" onclick="updateScore()"> लुम्बिनी</label>
+      <label><input type="radio" name="q15" value="0" onclick="updateScore()"> पोखरा</label>
+      <label><input type="radio" name="q15" value="0" onclick="updateScore()"> जनकपुर</label>
+    </div>
+
+    <div class="question">16. नेपालको राष्ट्रिय पक्षी कुन हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q16" value="0" onclick="updateScore()"> काग</label>
+      <label><input type="radio" name="q16" value="1" onclick="updateScore()"> डाँफे</label>
+      <label><input type="radio" name="q16" value="0" onclick="updateScore()"> कठफोडा</label>
+      <label><input type="radio" name="q16" value="0" onclick="updateScore()"> मुनाल</label>
+    </div>
+
+    <div class="question">17. नेपालको राष्ट्रिय गान कसले लेखेका हुन्?</div>
+    <div class="options">
+      <label><input type="radio" name="q17" value="0" onclick="updateScore()"> लेखनाथ पौडेल</label>
+      <label><input type="radio" name="q17" value="1" onclick="updateScore()"> प्रदीपकुमार राई</label>
+      <label><input type="radio" name="q17" value="0" onclick="updateScore()"> ब्युला राई</label>
+      <label><input type="radio" name="q17" value="0" onclick="updateScore()"> भूपी शेरचन</label>
+    </div>
+
+    <div class="question">18. नेपालको पहिलो महिला राष्ट्रपति को हुन्?</div>
+    <div class="options">
+      <label><input type="radio" name="q18" value="1" onclick="updateScore()"> विद्या भण्डारी</label>
+      <label><input type="radio" name="q18" value="0" onclick="updateScore()"> सिता दाहाल</label>
+      <label><input type="radio" name="q18" value="0" onclick="updateScore()"> पद्मा अर्याल</label>
+      <label><input type="radio" name="q18" value="0" onclick="updateScore()"> मीनबहादुर</label>
+    </div>
+
+    <div class="question">19. नेपालको राष्ट्रिय फल कुन हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q19" value="0" onclick="updateScore()"> स्याउ</label>
+      <label><input type="radio" name="q19" value="0" onclick="updateScore()"> केरा</label>
+      <label><input type="radio" name="q19" value="1" onclick="updateScore()"> आरू</label>
+      <label><input type="radio" name="q19" value="0" onclick="updateScore()"> अङ्गुर</label>
+    </div>
+
+    <div class="question">20. नेपालको सबैभन्दा ठूलो जिल्ला कुन हो?</div>
+    <div class="options">
+      <label><input type="radio" name="q20" value="0" onclick="updateScore()"> मुगु</label>
+      <label><input type="radio" name="q20" value="1" onclick="updateScore()"> डोल्पा</label>
+      <label><input type="radio" name="q20" value="0" onclick="updateScore()"> म्याग्दी</label>
+      <label><input type="radio" name="q20" value="0" onclick="updateScore()"> तेह्रथुम</label>
+    </div>
+
+    <div class="question">21. नेपालमा प्रथम आम निर्वाचन कहिले भएको थियो?</div>
+    <div class="options">
+      <label><input type="radio" name="q21" value="1" onclick="updateScore()"> २०१५</label>
+      <label><input type="radio" name="q21" value="0" onclick="updateScore()"> २००७</label>
+      <label><input type="radio" name="q21" value="0" onclick="updateScore()"> २०२०</label>
+      <label><input type="radio" name="q21" value="0" onclick="updateScore()"> २०१७</label>
+    </div>
+
+  </form>
+
+  <div class="scoreboard">
+    ✅ सही उत्तर: <span id="correct">0</span> &nbsp;&nbsp;&nbsp;&nbsp;
+    ❌ गलत उत्तर: <span id="wrong">0</span>
+  </div>
+
+  <script>
+    function updateScore() {
+      const checkedInputs = document.querySelectorAll('input[type=radio]:checked');
+      let correct = 0;
+      let wrong = 0;
+      checkedInputs.forEach(input => {
+        if (input.value === "1") correct++;
+        else wrong++;
+      });
+      document.getElementById("correct").innerText = correct;
+      document.getElementById("wrong").innerText = wrong;
+    }
+  </script>
+  <h2>Sandesh Pandey is a talented Computer Science student with a passion for coding, creativity, and problem-solving. Skilled in designing interactive projects, he created an engaging Quiz Game that combines fun with learning. Known for his quick learning, innovative thinking, and attention to detail, Sandesh continues to explore new ideas and push his technical skills forward, aiming to make a mark in the tech world.</h2>
+</body>
+</html>
